@@ -1,0 +1,130 @@
+/* FILE: assets/css/style.css */
+
+/* Definição de Variáveis CSS Customizadas para Acessibilidade/Manutenção */
+:root {
+  --color-primary-bg: #0b0b0b;
+  --color-secondary-bg: #1c1c1c;
+  --color-highlight: #ffd400;
+  --color-text-light: #ffffff;
+}
+
+/* Estilo Básico do Body e Tipografia */
+body {
+  font-family: "Poppins", sans-serif;
+  color: var(--color-text-light);
+  background-color: var(--color-primary-bg);
+}
+
+/* Estilo do Hero (Garantir Fallback e Contraste) */
+.hero-bg {
+  /* Fallback para imagem no HTML, garantindo um mínimo de altura */
+  min-height: 100vh;
+  /* Ajuste fino do padding superior para compensar o header fixo */
+  padding-top: 6rem; /* Ajuste para mobile/md */
+}
+
+@media (min-width: 768px) {
+  .hero-bg {
+    padding-top: 8rem; /* Ajuste para desktop */
+  }
+}
+
+/* Títulos das Seções */
+.section-title {
+  position: relative;
+  display: inline-block;
+  padding-bottom: 0.5rem;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: 0;
+  transform: translateX(-50%);
+  width: 60px; /* Linha de destaque */
+  height: 4px;
+  background-color: var(--color-highlight);
+  border-radius: 2px;
+}
+
+/* Estilo do Botão Flutuante do WhatsApp */
+.whatsapp-button {
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.6); /* Sombra verde */
+}
+
+.whatsapp-button:hover {
+  box-shadow: 0 6px 20px rgba(37, 211, 102, 0.8);
+}
+
+/* Estilo dos Links de Navegação */
+.nav-link,
+.mobile-nav-link {
+  /* Adicionar um pequeno sublinhado animado para UX */
+  position: relative;
+  transition: color 0.3s ease;
+}
+
+.nav-link::after {
+  content: "";
+  position: absolute;
+  width: 0;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background-color: var(--color-highlight);
+  transition: width 0.3s ease;
+}
+
+.nav-link:hover::after,
+.nav-link:focus::after {
+  width: 100%;
+}
+
+/* Lightbox Modal (Para ser controlado por JS) */
+#lightbox {
+  /* Padrão 'display: none' no HTML, mas aqui o flex garante centralização */
+  display: none;
+  transition: opacity 0.3s ease;
+  cursor: zoom-out;
+}
+
+#lightbox.open {
+  display: flex; /* Alterna para mostrar */
+  opacity: 1;
+}
+
+/* Melhoria da Acessibilidade de Foco (Teclado) */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid var(--color-highlight);
+  outline-offset: 2px;
+}
+
+/* Input/Textarea Customizado para combinar com o tema escuro */
+input:not([type="submit"]):not([type="hidden"]),
+select,
+textarea {
+  color: var(--color-text-light) !important;
+  background-color: var(--color-primary-bg) !important;
+  border-color: var(--color-secondary-bg) !important;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  border-color: var(--color-highlight) !important;
+}
+
+/* Lazy Load Placeholder (opcional, para ser mais suave) */
+.lazy-load {
+  transition: opacity 0.5s ease-in-out;
+  opacity: 0; /* Começa invisível */
+}
+
+.lazy-load.loaded {
+  opacity: 1; /* Torna-se visível ao carregar */
+}
