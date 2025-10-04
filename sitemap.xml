@@ -1,0 +1,30 @@
+<!-- FILE: sitemap.xml -->
+
+<?xml version="1.0" encoding="UTF-8"?>
+
+<urlset xmlns="[link suspeito removido]">
+<url>
+<loc>URL_DO_SEU_SITE_AQUI/</loc>
+<lastmod>2024-01-01</lastmod>
+<changefreq>daily</changefreq>
+<priority>1.0</priority>
+</url>
+<url>
+<loc>URL_DO_SEU_SITE_AQUI/#servicos</loc>
+<lastmod>2024-01-01</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.8</priority>
+</url>
+<url>
+<loc>URL_DO_SEU_SITE_AQUI/#galeria</loc>
+<lastmod>2024-01-01</lastmod>
+<changefreq>monthly</changefreq>
+<priority>0.6</priority>
+</url>
+<url>
+<loc>URL_DO_SEU_SITE_AQUI/#contato</loc>
+<lastmod>2024-01-01</lastmod>
+<changefreq>weekly</changefreq>
+<priority>0.7</priority>
+</url>
+</urlset>

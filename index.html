@@ -1,0 +1,617 @@
+<!-- FILE: index.html -->
+<!DOCTYPE html>
+<html lang="pt-BR" class="scroll-smooth">
+  <head>
+    <!-- Meta Tags Essenciais e SEO -->
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Estética Originales | Detalhamento Automotivo Premium</title>
+    <meta
+      name="description"
+      content="Estética Originales: Seu centro de detalhamento automotivo premium. Polimento, vitrificação, lavagem técnica e cuidado com o motor. Agende seu serviço!"
+    />
+    <meta
+      property="og:title"
+      content="Estética Originales | Detalhamento Automotivo Premium"
+    />
+    <meta
+      property="og:description"
+      content="Seu carro merece o tratamento Originales."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="URL_DO_SEU_SITE_AQUI" />
+    <meta property="og:image" content="assets/images/destaque1.jpg.png" />
+
+    <!-- Favicon Placeholder -->
+    <link rel="icon" href="assets/images/logo.png" type="image/png" />
+
+    <!-- Google Fonts: Poppins -->
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom CSS Styles -->
+    <link rel="stylesheet" href="assets/css/style.css" />
+
+    <!-- Configuração do Tailwind para a paleta de cores customizada -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              "primary-bg": "#0B0B0B",
+              "secondary-bg": "#1C1C1C",
+              highlight: "#FFD400",
+              "text-light": "#FFFFFF",
+            },
+            fontFamily: {
+              sans: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body class="bg-primary-bg text-text-light font-sans antialiased">
+    <!-- Header Fixo -->
+    <header
+      class="fixed top-0 left-0 w-full bg-primary-bg/95 backdrop-blur-sm shadow-lg z-50 transition-all duration-300 border-b border-highlight/20"
+      id="main-header"
+    >
+      <div
+        class="container mx-auto px-4 sm:px-6 lg:px-8 flex justify-between items-center py-3"
+      >
+        <!-- Logo -->
+        <a
+          href="#hero"
+          class="flex items-center space-x-2 transition-opacity hover:opacity-80"
+        >
+          <img
+            src="assets/images/logo.png"
+            alt="Logo Estética Originales"
+            class="h-8 md:h-10 w-auto"
+          />
+          <span
+            class="text-xl font-bold text-text-light tracking-wider hidden sm:block"
+            >ORIGINALES</span
+          >
+        </a>
+
+        <!-- Navegação -->
+        <nav class="hidden md:block">
+          <ul class="flex space-x-6 text-sm font-semibold">
+            <li>
+              <a
+                href="#sobre"
+                class="nav-link text-text-light hover:text-highlight transition-colors duration-200"
+                >Sobre</a
+              >
+            </li>
+            <li>
+              <a
+                href="#servicos"
+                class="nav-link text-text-light hover:text-highlight transition-colors duration-200"
+                >Serviços</a
+              >
+            </li>
+            <li>
+              <a
+                href="#galeria"
+                class="nav-link text-text-light hover:text-highlight transition-colors duration-200"
+                >Galeria</a
+              >
+            </li>
+            <li>
+              <a
+                href="#depoimentos"
+                class="nav-link text-text-light hover:text-highlight transition-colors duration-200"
+                >Depoimentos</a
+              >
+            </li>
+            <li>
+              <a
+                href="#contato"
+                class="nav-link text-text-light hover:text-highlight transition-colors duration-200"
+                >Contato</a
+              >
+            </li>
+          </ul>
+        </nav>
+
+        <!-- Botão Mobile (Hambúrguer) - Funcionalidade no script.js -->
+        <button
+          id="menu-toggle"
+          class="md:hidden text-highlight focus:outline-none p-2 rounded-md hover:bg-secondary-bg transition-colors duration-200"
+          aria-label="Abrir Menu"
+        >
+          <svg
+            class="w-6 h-6"
+            fill="none"
+            stroke="currentColor"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              stroke-width="2"
+              d="M4 6h16M4 12h16m-7 6h7"
+            ></path>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Menu Mobile (oculto por padrão) -->
+      <nav
+        id="mobile-menu"
+        class="hidden md:hidden bg-primary-bg/95 border-t border-highlight/20"
+      >
+        <ul
+          class="flex flex-col text-center py-3 space-y-2 text-base font-semibold"
+        >
+          <li>
+            <a
+              href="#sobre"
+              class="mobile-nav-link block p-2 text-text-light hover:bg-secondary-bg hover:text-highlight transition-colors duration-200"
+              >Sobre</a
+            >
+          </li>
+          <li>
+            <a
+              href="#servicos"
+              class="mobile-nav-link block p-2 text-text-light hover:bg-secondary-bg hover:text-highlight transition-colors duration-200"
+              >Serviços</a
+            >
+          </li>
+          <li>
+            <a
+              href="#galeria"
+              class="mobile-nav-link block p-2 text-text-light hover:bg-secondary-bg hover:text-highlight transition-colors duration-200"
+              >Galeria</a
+            >
+          </li>
+          <li>
+            <a
+              href="#depoimentos"
+              class="mobile-nav-link block p-2 text-text-light hover:bg-secondary-bg hover:text-highlight transition-colors duration-200"
+              >Depoimentos</a
+            >
+          </li>
+          <li>
+            <a
+              href="#contato"
+              class="mobile-nav-link block p-2 text-text-light hover:bg-secondary-bg hover:text-highlight transition-colors duration-200"
+              >Contato</a
+            >
+          </li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <!-- Seção Hero (Destaque Principal) -->
+      <section
+        id="hero"
+        class="hero-bg relative pt-24 md:pt-32 flex items-center justify-center text-center min-h-screen bg-cover bg-center"
+        style="background-image: url('assets/images/destaque1.jpg.png')"
+      >
+        <div class="absolute inset-0 bg-primary-bg/70 backdrop-blur-sm"></div>
+        <div class="relative max-w-4xl px-6 py-12 md:py-24 space-y-6">
+          <h1
+            class="text-4xl sm:text-6xl font-extrabold text-text-light leading-tight tracking-tight"
+          >
+            <span class="text-highlight">O Detalhamento</span> que Seu Carro
+            Merece.
+          </h1>
+          <p class="text-xl text-gray-200 max-w-2xl mx-auto">
+            Transformamos veículos comuns em obras de arte. Qualidade, técnica e
+            paixão em cada detalhe.
+          </p>
+          <div class="pt-4">
+            <a
+              href="https://wa.me/5511959486234?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20servi%C3%A7o%20de%20detalhamento."
+              target="_blank"
+              class="inline-block px-8 py-3 bg-highlight text-primary-bg font-bold text-lg rounded-full shadow-lg hover:shadow-2xl hover:bg-white transition-all duration-300 transform hover:scale-105 focus:outline-none focus:ring-4 focus:ring-highlight/50"
+            >
+                            Agende Agora!            
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Sobre Nós -->
+      <section id="sobre" class="py-16 md:py-24 bg-primary-bg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+          <h2
+            class="section-title text-3xl font-bold text-center mb-12 text-highlight"
+          >
+            NOSSA PAIXÃO PELO DETALHE
+          </h2>
+          <div class="flex flex-col lg:flex-row items-center lg:space-x-12">
+            <div class="lg:w-1/2 mb-8 lg:mb-0">
+              <!-- IMAGEM CORRIGIDA PARA CARREGAMENTO IMEDIATO (SRC) -->
+              <img
+                src="assets/images/lavagem1.jpg"
+                alt="Detalhamento de motor de alta performance"
+                class="w-full rounded-xl shadow-2xl transition-all duration-500 hover:shadow-highlight/50"
+              />
+            </div>
+            <div class="lg:w-1/2 space-y-6 text-lg text-gray-300">
+              <p>
+                A Estética Originales nasceu da crença de que um carro não é
+                apenas um meio de transporte, mas uma extensão da sua
+                identidade. Nosso compromisso é ir além da lavagem superficial,
+                aplicando técnicas avançadas de detalhamento automotivo.
+              </p>
+              <p>
+                Utilizamos produtos de ponta e equipamentos de última geração
+                para garantir resultados que superam expectativas, seja em um
+                polimento técnico, vitrificação de pintura ou higienização
+                interna completa.
+              </p>
+              <p class="font-semibold text-text-light">
+                Visite-nos em:
+                <span class="text-highlight"
+                  >R. Ribeiro Junqueira, 417 - Vila Roque - SP</span
+                >
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Serviços -->
+      <section id="servicos" class="py-16 md:py-24 bg-secondary-bg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+          <h2
+            class="section-title text-3xl font-bold text-center mb-16 text-highlight"
+          >
+            SERVIÇOS EXCLUSIVOS
+          </h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+            <!-- Card 1: Polimento Técnico - IMAGEM CORRIGIDA PARA SRC -->
+            <div
+              class="service-card p-6 bg-primary-bg rounded-xl shadow-xl hover:shadow-highlight/50 transition-all duration-300 transform hover:-translate-y-1 border border-highlight/30"
+            >
+              <h3 class="text-xl font-bold mb-3 text-highlight">
+                Polimento Técnico
+              </h3>
+              <img
+                src="assets/images/polimento.png"
+                alt="Serviço de restauração e polimento de farol"
+                class="w-full h-36 object-cover rounded-lg mb-4"
+              />
+              <p class="text-gray-400 text-sm">
+                Remoção de riscos, hologramas e oxidação. Restauração completa
+                do brilho e profundidade da pintura com proteção de cera ou
+                selante.
+              </p>
+            </div>
+
+            <!-- Card 2: Vitrificação de Pintura - IMAGEM CORRIGIDA PARA SRC -->
+            <div
+              class="service-card p-6 bg-primary-bg rounded-xl shadow-xl hover:shadow-highlight/50 transition-all duration-300 transform hover:-translate-y-1 border border-highlight/30"
+            >
+              <h3 class="text-xl font-bold mb-3 text-highlight">
+                Vitrificação
+              </h3>
+              <img
+                src="assets/images/destaque2.jpg.png"
+                alt="Carro com pintura vitrificada brilhando"
+                class="w-full h-36 object-cover rounded-lg mb-4"
+              />
+              <p class="text-gray-400 text-sm">
+                Aplicação de revestimento cerâmico de alta durabilidade para
+                máxima proteção contra raios UV, seiva de árvores e fezes de
+                pássaros.
+              </p>
+            </div>
+
+            <!-- Card 3: Lavagem Técnica Premium - IMAGEM CORRIGIDA PARA SRC -->
+            <div
+              class="service-card p-6 bg-primary-bg rounded-xl shadow-xl hover:shadow-highlight/50 transition-all duration-300 transform hover:-translate-y-1 border border-highlight/30"
+            >
+              <h3 class="text-xl font-bold mb-3 text-highlight">
+                Lavagem Detalhada
+              </h3>
+              <img
+                src="assets/images/lavagem1.jpg"
+                alt="Lavagem de carro detalhada com espuma"
+                class="w-full h-36 object-cover rounded-lg mb-4"
+              />
+              <p class="text-gray-400 text-sm">
+                Lavagem a seco ou com água de forma minuciosa, com foco em
+                caixas de roda, motor e descontaminação de pintura. Sem riscos.
+              </p>
+            </div>
+
+            <!-- Card 4: Higienização e Detalhamento Interno - IMAGEM CORRIGIDA PARA SRC -->
+            <div
+              class="service-card p-6 bg-primary-bg rounded-xl shadow-xl hover:shadow-highlight/50 transition-all duration-300 transform hover:-translate-y-1 border border-highlight/30"
+            >
+              <h3 class="text-xl font-bold mb-3 text-highlight">
+                Detalhe Interno
+              </h3>
+              <img
+                src="assets/images/detalhamento.png"
+                alt="Higienização de interior de carro"
+                class="w-full h-36 object-cover rounded-lg mb-4"
+              />
+              <p class="text-gray-400 text-sm">
+                Limpeza profunda de bancos, carpetes, teto e painéis. Remoção de
+                odores e hidratação de couro para um interior como novo.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Antes & Depois -->
+      <section id="antes-depois" class="py-16 md:py-24 bg-primary-bg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+          <h2
+            class="section-title text-3xl font-bold text-center mb-12 text-highlight"
+          >
+            RESULTADO REAL
+          </h2>
+          <div
+            class="max-w-4xl mx-auto rounded-xl overflow-hidden shadow-2xl border-4 border-secondary-bg"
+          >
+            <!-- IMAGEM CORRIGIDA PARA CARREGAMENTO IMEDIATO (SRC) -->
+            <img
+              src="assets/images/antes-depois1.jpg"
+              alt="Comparativo Antes e Depois do detalhamento de pintura"
+              class="w-full"
+            />
+          </div>
+          <p class="text-center mt-6 text-lg text-gray-400">
+            O poder do detalhamento: de oxidado a espelhado.
+          </p>
+        </div>
+      </section>
+
+      <!-- Seção Depoimentos -->
+      <section id="depoimentos" class="py-16 md:py-24 bg-primary-bg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8">
+          <h2
+            class="section-title text-3xl font-bold text-center mb-12 text-highlight"
+          >
+            O QUE DIZEM NOSSOS CLIENTES
+          </h2>
+
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <!-- Depoimento 1: Flaviano (Ecosport) -->
+            <div
+              class="testimonial-card p-6 bg-secondary-bg rounded-xl shadow-xl border-t-4 border-highlight"
+            >
+              <p class="text-highlight text-2xl mb-3">“</p>
+              <p class="text-gray-300 italic mb-4 text-base">
+                "Galera esses caras são feras no que faz ficou show a
+                Ecosport👏👏👏"
+              </p>
+              <p class="font-semibold text-text-light">
+                - Flaviano (Ford Ecosport)
+              </p>
+            </div>
+
+            <!-- Depoimento 2: Lucas Escarabote (C3 - Lavagem) -->
+            <div
+              class="testimonial-card p-6 bg-secondary-bg rounded-xl shadow-xl border-t-4 border-highlight"
+            >
+              <p class="text-highlight text-2xl mb-3">“</p>
+              <p class="text-gray-300 italic mb-4 text-base">
+                "O detalhe da lavagem é impecável. O C3 nunca esteve tão limpo e
+                o cuidado com os frisos e rodas mostra a atenção da equipe.
+                Serviço nota 10!"
+              </p>
+              <p class="font-semibold text-text-light">
+                - Lucas Escarabote (Citroën C3)
+              </p>
+            </div>
+
+            <!-- Depoimento 3: Erik (Irmão do Lucas - Polimento Simulado) -->
+            <div
+              class="testimonial-card p-6 bg-secondary-bg rounded-xl shadow-xl border-t-4 border-highlight"
+            >
+              <p class="text-highlight text-2xl mb-3">“</p>
+              <p class="text-gray-300 italic mb-4 text-base">
+                "O atendimento é de primeira e a qualidade do polimento que
+                fizeram no meu carro superou as expectativas. Profissionais de
+                verdade."
+              </p>
+              <p class="font-semibold text-text-light">- Derick</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Seção Contato -->
+      <section id="contato" class="py-16 md:py-24 bg-secondary-bg">
+        <div class="container mx-auto px-4 sm:px-6 lg:px-8 max-w-xl">
+          <h2
+            class="section-title text-3xl font-bold text-center mb-12 text-highlight"
+          >
+            FALE CONOSCO
+          </h2>
+
+          <form
+            name="contact"
+            method="POST"
+            data-netlify="true"
+            netlify-honeypot="bot-field"
+            class="bg-primary-bg p-8 rounded-xl shadow-2xl space-y-4"
+          >
+            <input type="hidden" name="form-name" value="contact" />
+            <div hidden>
+              <label>Não preencha: <input name="bot-field" /></label>
+            </div>
+
+            <div>
+              <label
+                for="name"
+                class="block text-sm font-medium text-gray-300 mb-1"
+                >Seu Nome</label
+              >
+              <input
+                type="text"
+                id="name"
+                name="name"
+                required
+                class="w-full p-3 bg-primary-bg border border-gray-600 rounded-lg text-text-light focus:ring-highlight focus:border-highlight transition duration-200"
+                placeholder="Seu nome completo"
+              />
+            </div>
+
+            <div>
+              <label
+                for="email"
+                class="block text-sm font-medium text-gray-300 mb-1"
+                >Seu Email</label
+              >
+              <input
+                type="email"
+                id="email"
+                name="email"
+                required
+                class="w-full p-3 bg-primary-bg border border-gray-600 rounded-lg text-text-light focus:ring-highlight focus:border-highlight transition duration-200"
+                placeholder="seu.email@exemplo.com"
+              />
+            </div>
+
+            <div>
+              <label
+                for="phone"
+                class="block text-sm font-medium text-gray-300 mb-1"
+                >Telefone (WhatsApp)</label
+              >
+              <input
+                type="tel"
+                id="phone"
+                name="phone"
+                required
+                class="w-full p-3 bg-primary-bg border border-gray-600 rounded-lg text-text-light focus:ring-highlight focus:border-highlight transition duration-200"
+                placeholder="(99) 99999-9999"
+              />
+            </div>
+
+            <div>
+              <label
+                for="service"
+                class="block text-sm font-medium text-gray-300 mb-1"
+                >Serviço de Interesse</label
+              >
+              <select
+                id="service"
+                name="service"
+                required
+                class="w-full p-3 bg-primary-bg border border-gray-600 rounded-lg text-text-light focus:ring-highlight focus:border-highlight transition duration-200 appearance-none"
+              >
+                <option value="">Selecione um Serviço</option>
+                <option value="Polimento">Polimento Técnico</option>
+                <option value="Vitrificacao">Vitrificação</option>
+                <option value="Lavagem">Lavagem Detalhada Premium</option>
+                <option value="Interno">Detalhe Interno / Higienização</option>
+                <option value="Outro">Outro (Especifique na mensagem)</option>
+              </select>
+            </div>
+
+            <div>
+              <label
+                for="message"
+                class="block text-sm font-medium text-gray-300 mb-1"
+                >Mensagem</label
+              >
+              <textarea
+                id="message"
+                name="message"
+                rows="4"
+                required
+                class="w-full p-3 bg-primary-bg border border-gray-600 rounded-lg text-text-light focus:ring-highlight focus:border-highlight transition duration-200"
+                placeholder="Detalhe o seu pedido aqui..."
+              ></textarea>
+            </div>
+
+            <button
+              type="submit"
+              class="w-full p-3 bg-highlight text-primary-bg font-bold rounded-lg shadow-md hover:bg-white transition-colors duration-300 focus:outline-none focus:ring-4 focus:ring-highlight/50"
+            >
+              Enviar Solicitação
+            </button>
+
+            <p class="text-xs text-center text-gray-500 pt-2">
+              Usamos Netlify Forms para o envio seguro do formulário.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-primary-bg py-8 border-t border-secondary-bg">
+      <div class="container mx-auto px-4 text-center text-gray-400 text-sm">
+        <p>&copy; 2024 Estética Originales. Todos os direitos reservados.</p>
+        <p class="mt-2">
+          Localização:
+          <span class="text-text-light"
+            >R. Ribeiro Junqueira, 417 - Vila Roque - SP</span
+          >
+          | Telefone:
+          <a href="tel:TELEFONE_WHATSAPP" class="hover:text-highlight"
+            >(11) 95948-6234</a
+          >
+        </p>
+      </div>
+    </footer>
+
+    <!-- Botão Flutuante do WhatsApp -->
+    <a
+      id="whatsapp-float"
+      href="https://wa.me/5511959486234?text=Ol%C3%A1!%20Gostaria%20de%20agendar%20um%20servi%C3%A7o%20de%20detalhamento."
+      target="_blank"
+      class="whatsapp-button fixed bottom-6 right-6 p-4 rounded-full bg-[#25D366] text-white shadow-xl hover:shadow-2xl transition-all duration-300 z-50 transform hover:scale-110"
+      aria-label="Fale conosco via WhatsApp"
+    >
+      <svg
+        xmlns="http://www.w3.org/2000/svg"
+        class="w-8 h-8"
+        viewBox="0 0 24 24"
+        fill="currentColor"
+      >
+        <path
+          d="M12.001 2c-5.522 0-10 4.478-10 10 0 1.777.464 3.447 1.282 4.887l-.924 3.376 3.463-.906c1.385.73 2.946 1.139 4.179 1.139l.001.001c5.522 0 10-4.478 10-10s-4.478-10-10-10zm-.001 18c-1.399 0-2.735-.357-3.896-1.036l-.285-.169-2.955.772.8-.823-.198-.316c-.72-1.144-1.109-2.48-1.109-3.898 0-4.418 3.582-8 8-8s8 3.582 8 8-3.582 8-8 8zm3.824-6.84c-.212-.105-1.25-.618-1.446-.688-.194-.07-.336-.105-.477.105-.14.21-.548.687-.672.827-.123.14-.247.158-.458.053-.21-.105-.9-.33-1.706-1.054-.63-.564-1.056-1.26-1.18-1.47-.122-.21-.013-.33.092-.435.093-.093.21-.247.315-.371.104-.123.14-.21.21-.35.07-.14-.035-.27-.035-.35-.008-.105-.078-.28-.27-.673-.194-.392-.37-.323-.474-.323-.106 0-.21-.008-.315-.008-.105 0-.27.035-.41.175-.14.14-.53.518-.53 1.258 0 .74.548 1.45 1.054 2.155 1.054 1.47 2.053 1.9 3.012 2.213.256.082.433.105.586.088.169-.017.518-.21.673-.419.155-.21.155-.393.105-.473-.053-.08-.193-.14-.403-.247z"
+        />
+      </svg>
+    </a>
+
+    <!-- Lightbox Modal (Hidden by default) -->
+    <div
+      id="lightbox"
+      class="fixed inset-0 bg-black/90 hidden items-center justify-center z-[9999] p-4 cursor-zoom-out"
+      aria-modal="true"
+      role="dialog"
+    >
+      <div class="max-w-7xl max-h-full overflow-hidden relative">
+        <img
+          id="lightbox-image"
+          src=""
+          alt="Imagem ampliada da galeria"
+          class="max-w-full max-h-[90vh] rounded-lg shadow-2xl pointer-events-none"
+        />
+        <button
+          id="lightbox-close"
+          class="absolute top-4 right-4 text-white text-3xl font-bold bg-secondary-bg/70 rounded-full w-10 h-10 flex items-center justify-center transition-opacity hover:opacity-70"
+          aria-label="Fechar galeria"
+        >
+          &times;
+        </button>
+      </div>
+    </div>
+
+    <!-- Custom JavaScript -->
+    <script src="assets/js/script.js"></script>
+  </body>
+</html>
